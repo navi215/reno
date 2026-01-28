@@ -1,3 +1,3 @@
 # reno
 
-secure of the key
+secure of the key mode
